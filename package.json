@@ -1,0 +1,38 @@
+{
+  "name": "sistema-web-completo",
+  "version": "1.0.0",
+  "description": "Sistema web completo com frontend, backend e banco de dados",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev:backend",
+    "dev:all": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "npm run dev --workspace=@sistema-web/backend",
+    "dev:frontend": "npm run dev --workspace=@sistema-web/frontend",
+    "build": "npm run build --workspaces --if-present",
+    "build:backend": "npm run build --workspace=@sistema-web/backend",
+    "build:frontend": "npm run build --workspace=@sistema-web/frontend",
+    "start:backend": "npm run start --workspace=@sistema-web/backend",
+    "start:frontend": "npm run preview --workspace=@sistema-web/frontend",
+    "clean": "npm run clean --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "keywords": [
+    "web",
+    "fullstack",
+    "autenticacao",
+    "monorepo",
+    "workspaces"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
+
